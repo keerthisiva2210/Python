@@ -1,0 +1,8 @@
+name1=input("First person name: ")
+mark1=float(input("First person mark: "))
+name2=input("Second person name: ")
+mark2=float(input("Second person mark: "))
+print("{:<10}{:>10}".format("Name","Mark"))
+print("-"*20)
+print("{:<10}{:>10.2f}".format(name1,mark1))
+print("{:<10}{:>10.2f}".format(name2,mark2))
